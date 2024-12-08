@@ -12,7 +12,6 @@ This project was created and developed using python code functions in order to m
 - https://www.python.org/
 - https://code.visualstudio.com/
 - www.gkphilippines.com 
-- www.boothandpartners.com
 - https://www.facebook.com/altsysacademy
 
 
@@ -35,7 +34,7 @@ This project is used by the following:
 
 
 ## 🚀 About Me
-I'm currently a student at GK Global Knowledge www.gkphilippines.com taking a course of BSIS - Cybersecurity Track. I also work as a Property Management - Data Entry Specialist at Booth and Partners Inc. Philippines www.boothandpartners.com
+Currently, I am a student at GK Global Knowledge ([www.gkphilippines.com](http://www.gkphilippines.com/)) pursuing a Bachelor of Science in Information Systems (BSIS) with a specialization in Cybersecurity Track. I also work in Property Management as a Data Entry Specialist at Booth and Partners Inc., Philippines ([www.boothandpartners.com](http://www.boothandpartners.com/)).
 
 
 ## 🔗 Links
